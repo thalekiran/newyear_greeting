@@ -1,0 +1,140 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Vrajraj!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;
+ padding:clamp(16px,5vw,56px) 16px;color:white;text-align:center;
+ font:400 18px/1.6 Outfit,system-ui,sans-serif;
+ background:radial-gradient(ellipse at 0 100%,#ad64ff,transparent 57%),
+ radial-gradient(ellipse at 100% 0,#ff91ce,transparent 52%),
+ linear-gradient(130deg,#492195,#9d37bf 49%,#f34d9c);
+}
+#sky,#confetti{position:fixed;inset:0;overflow:hidden;pointer-events:none}
+#confetti{z-index:3}
+.star{position:absolute;background:#fffbd7;clip-path:polygon(50% 0,60% 38%,100% 50%,60% 62%,50% 100%,40% 62%,0 50%,40% 38%);animation:twinkle 3s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.22;transform:scale(.65)}to{opacity:1}}
+.emoji{position:absolute;bottom:-80px;animation:rise linear forwards;filter:drop-shadow(0 5px 9px #5d126633)}
+@keyframes rise{
+ 0%{opacity:0;transform:rotate(-16deg)}
+ 12%,85%{opacity:.94}
+ 50%{transform:translate(var(--drift),-55vh) rotate(14deg)}
+ 100%{opacity:0;transform:translateY(calc(-100vh - 170px)) rotate(-12deg)}
+}
+main{
+ position:relative;width:min(620px,100%);padding:clamp(28px,5vh,52px) clamp(20px,6vw,64px);
+ border:1px solid #ffffff69;border-radius:36px;
+ background:linear-gradient(145deg,#ffffff38,#ffffff12),#80218b33;
+ backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);
+ box-shadow:0 26px 72px #4f0e713d,inset 0 1px 1px #ffffff44;
+ animation:enter .85s ease-out both
+}
+@keyframes enter{from{opacity:0;transform:translateY(22px)}}
+.cake{width:clamp(126px,20vh,174px);display:block;margin:0 auto 18px;filter:drop-shadow(0 9px 12px #76216155)}
+h1{margin:0;animation:glow 2.5s ease-in-out infinite alternate}
+@keyframes glow{
+ from{text-shadow:0 0 8px #ffffff55,0 0 24px #ff91ca88}
+ to{text-shadow:0 0 12px #ffffffaa,0 0 36px #ffb6ed,0 0 60px #ff97c8}
+}
+.greeting{display:flex;align-items:center;justify-content:center;gap:14px;font:600 clamp(13px,3.6vw,21px)/1.4 Outfit,system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+.greeting:before,.greeting:after{content:"";height:1px;width:10%;background:linear-gradient(90deg,transparent,#ffe5bb)}
+.greeting:after{transform:rotate(180deg)}
+.name{display:block;font:400 clamp(68px,17vw,122px)/1.22 "Great Vibes","Brush Script MT",cursive;margin:8px 0 0}
+p{max-width:440px;margin:12px auto 30px;font-size:clamp(16px,2vw,19px);text-wrap:pretty}
+button{display:inline-flex;align-items:center;gap:11px;border:0;border-radius:99px;background:linear-gradient(#fff,#ffe6f3);color:#972379;padding:16px 32px;font:600 18px Outfit,system-ui,sans-serif;box-shadow:0 8px 26px #74105950,0 0 22px #ffceec55;cursor:pointer;transition:transform .2s}
+button:hover{transform:translateY(-3px)}
+button:active{transform:scale(.96)}
+button:focus-visible{outline:3px solid white;outline-offset:5px}
+.piece{position:absolute;top:-18px;animation:fall var(--duration) ease-in forwards}
+@keyframes fall{to{transform:translate(var(--x),calc(100vh + 48px)) rotate(var(--spin))}}
+@media(max-width:520px){body{padding-block:52px}main{border-radius:26px}.name{margin-top:15px}p{margin-top:18px}}
+@media(prefers-reduced-motion:reduce){
+ main,h1,.star{animation:none}.emoji{display:none}
+ .piece{animation:fade .8s forwards;top:var(--y)}
+ @keyframes fade{to{opacity:0}}
+}
+</style>
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<main>
+<svg class="cake" viewBox="0 0 180 146" aria-hidden="true">
+ <defs>
+  <linearGradient id="pink"><stop stop-color="#ff78ab"/><stop offset=".45" stop-color="#ffb4cf"/><stop offset="1" stop-color="#f44a96"/></linearGradient>
+  <linearGradient id="cream" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#ffdfd7"/></linearGradient>
+  <g id="candle">
+   <rect x="-4" y="21" width="8" height="36" rx="2" fill="#ad75fa"/>
+   <path d="M-4 30l8-5m-8 15 8-5m-8 15 8-5" stroke="white" stroke-width="3"/>
+   <path d="M0 0Q-14 20 0 20Q13 19 0 0" fill="#ffb636"/>
+   <path d="M0 8Q-7 19 0 19Q7 19 0 8" fill="#fff7b4"/>
+  </g>
+  <path id="spark" d="M0-12Q1-1 9 0Q1 1 0 12Q-1 1-9 0Q-1-1 0-12" fill="#ffe997"/>
+ </defs>
+ <use href="#spark" x="25" y="50"/><use href="#spark" x="153" y="32"/>
+ <use href="#spark" transform="translate(165 83) scale(.65)"/>
+ <use href="#spark" transform="translate(43 23) scale(.5)"/>
+ <ellipse cx="90" cy="128" rx="70" ry="15" fill="#ccb0ff"/>
+ <ellipse cx="90" cy="125" rx="70" ry="15" fill="#fff3fd"/>
+ <path d="M34 66H146V119C146 140 34 140 34 119Z" fill="url(#pink)"/>
+ <path d="M34 103C34 123 146 123 146 103" fill="none" stroke="#fff0d6" stroke-width="7"/>
+ <path d="M34 66C34 45 146 45 146 66V86Q139 99 132 87T116 90V96Q108 109 100 96T82 93Q75 104 68 92T52 92Q44 109 34 90Z" fill="url(#cream)"/>
+ <ellipse cx="90" cy="66" rx="55" ry="14" fill="#fff9ed"/>
+ <use href="#candle" x="64" y="10"/><use href="#candle" x="116" y="10"/><use href="#candle" x="90" y="3"/>
+ <path d="M46 65l4 2m25 5 4-2m19 3 4 1m24-9 4-2" stroke="#ff6096" stroke-width="3" stroke-linecap="round"/>
+</svg>
+<h1><span class="greeting">Happy Birthday</span> <span class="name">Vrajraj!</span></h1>
+<p>You have a way of making ordinary days feel special. I hope today you feel every bit of the joy you bring to others. Here’s to big dreams, late-night laughs, and a year full of both.</p>
+<button type="button">
+<svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 3Q11 12 19 13Q11 14 10 23Q9 14 1 13Q9 12 10 3M19 0Q19 5 24 5Q19 6 19 11Q18 6 14 5Q18 5 19 0M20 16L21 19L24 20L21 21L20 24L19 21L16 20L19 19Z"/></svg>
+Make a Wish</button>
+</main>
+<div id="confetti" aria-hidden="true"></div>
+<script>
+const sky = document.querySelector('#sky');
+const confetti = document.querySelector('#confetti');
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const random = max => Math.random()*max;
+function particle(parent, type, style) {
+  const node = document.createElement('span');
+  node.className = type;
+  node.style.cssText = style;
+  if (type !== 'star') node.addEventListener('animationend', () => node.remove(), {once:true});
+  parent.append(node);
+  return node;
+}
+for(let i=0;i<90;i++){
+  const size = 3+random(10);
+  particle(sky,'star',`width:${size}px;height:${size}px;left:${random(100)}%;top:${random(100)}%;animation-delay:-${random(6)}s`);
+}
+const emojis = ['🎂','🎈','🎁','⭐','💖'];
+let count = 0;
+function floatEmoji(progress=0){
+  if(reduced.matches || document.hidden) return;
+  const duration = 13+random(6);
+  const x = count%2 ? 84+random(11) : 3+random(13);
+  const node = particle(sky,'emoji',`left:${x}%;font-size:clamp(22px,${2+random(1.4)}vw,48px);--drift:${random(70)-35}px;animation-duration:${duration}s;animation-delay:-${duration*progress}s`);
+  node.textContent = emojis[count++ % emojis.length];
+}
+for(let i=0;i<10;i++) floatEmoji(i/10);
+setInterval(floatEmoji,1500);
+document.querySelector('button').addEventListener('click',()=>{
+  confetti.replaceChildren();
+  const colors = ['#ffdf53','#ff659c','#72fbe4','#ffffff','#93bcff','#ff9148'];
+  for(let i=0;i<170;i++){
+    const size = 5+random(8);
+    particle(confetti,'piece',`left:${random(100)}%;width:${size}px;height:${size}px;
+      background:${colors[i%colors.length]};border-radius:${i%2?50:0}%;
+      --x:${random(44)-22}vw;--y:${random(100)}%;--spin:${random(1440)-720}deg;
+      --duration:${1.4+random(2)}s;animation-delay:${random(.4)}s`);
+  }
+});
+</script>
+</body>
+</html>
