@@ -60,6 +60,13 @@ button:focus-visible{outline:3px solid white;outline-offset:5px}
  .piece{animation:fade .8s forwards;top:var(--y)}
  @keyframes fade{to{opacity:0}}
 }
+body{padding-bottom:88px}
+#countdown{
+ position:fixed;left:16px;bottom:16px;z-index:4;padding:8px 16px;
+ background:#401668db;border:1px solid #ffffff69;border-radius:16px;
+ text-align:left;font-size:13px;pointer-events:none
+}
+#remaining{display:block;font-size:17px;font-weight:600;font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
@@ -90,7 +97,7 @@ button:focus-visible{outline:3px solid white;outline-offset:5px}
  <path d="M46 65l4 2m25 5 4-2m19 3 4 1m24-9 4-2" stroke="#ff6096" stroke-width="3" stroke-linecap="round"/>
 </svg>
 <h1><span class="greeting">Happy Birthday</span> <span class="name">Vrajraj!</span></h1>
-<p>You have a way of making ordinary days feel special. I hope today you feel every bit of the joy you bring to others. Here’s to big dreams, late-night laughs, and a year full of both.</p>
+<p>To the most amazing person I know - may your day be filled with joy, laughter, and cake! You deserve all the happiness in the world.</p>
 <button type="button">
 <svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 3Q11 12 19 13Q11 14 10 23Q9 14 1 13Q9 12 10 3M19 0Q19 5 24 5Q19 6 19 11Q18 6 14 5Q18 5 19 0M20 16L21 19L24 20L21 21L20 24L19 21L16 20L19 19Z"/></svg>
 Make a Wish</button>
@@ -135,6 +142,23 @@ document.querySelector('button').addEventListener('click',()=>{
       --duration:${1.4+random(2)}s;animation-delay:${random(.4)}s`);
   }
 });
+</script>
+<div id="countdown">15 August 2027 · IST<span id="remaining" role="timer"></span></div>
+<script>
+{
+ const target = Date.parse('2027-08-15T00:00:00+05:30');
+ const display = document.getElementById('remaining');
+ const pad = n => String(n).padStart(2,'0');
+ function updateCountdown(){
+  const seconds = Math.max(0, Math.ceil((target - Date.now()) / 1000));
+  const days = Math.floor(seconds / 86400);
+  const hours = Math.floor(seconds / 3600) % 24;
+  const minutes = Math.floor(seconds / 60) % 60;
+  display.textContent = `${days}d ${pad(hours)}h ${pad(minutes)}m ${pad(seconds % 60)}s`;
+  if(seconds > 0) setTimeout(updateCountdown, 1000);
+ }
+ updateCountdown();
+}
 </script>
 </body>
 </html>
